@@ -1,0 +1,24 @@
+﻿<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>經典俄羅斯方塊 (Tetris)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="tetris" width="240" height="400"></canvas>
+        <div id="score-board">
+            <div class="label">SCORE</div>
+            <div id="score">0</div>
+            <div class="label">LEVEL</div>
+            <div id="level">1</div>
+        </div>
+    </div>
+    <div id="controls-hint">
+        <p><kbd></kbd> <kbd></kbd> 移動 | <kbd></kbd> 旋轉 | <kbd></kbd> 加速 | <kbd>Q</kbd> 左轉 | <kbd>W</kbd> 右轉</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
