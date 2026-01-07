@@ -1,4 +1,4 @@
-﻿const canvas = document.getElementById('tetris');
+﻿﻿const canvas = document.getElementById('tetris');
 const context = canvas.getContext('2d');
 const scoreElement = document.getElementById('score');
 const levelElement = document.getElementById('level');
@@ -193,6 +193,11 @@ document.addEventListener('keydown', event => {
     else if (event.keyCode === 81) playerRotate(-1);
     else if (event.keyCode === 87 || event.keyCode === 38) playerRotate(1);
 });
+
+document.getElementById('btn-left').addEventListener('click', () => playerMove(-1));
+document.getElementById('btn-right').addEventListener('click', () => playerMove(1));
+document.getElementById('btn-down').addEventListener('click', () => playerDrop());
+document.getElementById('btn-rotate').addEventListener('click', () => playerRotate(1));
 
 playerReset();
 updateScore();
